@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Сайт-визитка — Короленко Дарья</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+
+<header class="landing-header">
+    <div class="landing-header-inner">
+        <div class="landing-title">
+            <h1>Короленко Дарья</h1>
+            <p>Продуктовый дизайнер</p>
+        </div>
+
+        <nav class="landing-nav">
+            <a href="#about">Обо мне</a>
+            <a href="#hackathons">Хакатоны</a>
+            <a href="#certificates">Сертификаты</a>
+            <a href="#experience">Опыт</a>
+            <a href="#contacts">Контакты</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+<!-- ОБО МНЕ -->
+<section id="about" class="section collapsible">
+    <h2 class="section-title">Обо мне</h2>
+
+    <div class="about">
+        <img src="assets/images/photo.jpg" alt="Фото Дарьи">
+
+        <div class="about-text">
+            <p>
+                Продуктовый дизайнер, студентка НИТУ МИСИС.
+                Победитель и призёр продуктовых хакатонов в составе команды MISIS x MISIS.
+            </p>
+            <p>
+                Работаю с UX-исследованиями, CJM, пользовательскими сценариями,
+                интерактивными прототипами и дизайн-системами в Figma.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- ХАКАТОНЫ -->
+<section id="hackathons" class="section collapsible">
+    <h2 class="section-title">Хакатоны</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Год</th>
+                <th>Название</th>
+                <th>Роль</th>
+                <th>Результат</th>
+                <th>Статус</th>
+            </tr>
+        </thead>
+        <tbody id="hackathonTable">
+            <tr><td>2024</td><td>Kokos Hackathon</td><td>Designer</td><td>1 место</td><td>Победа</td></tr>
+            <tr><td>2024</td><td>VTB OpenAPI</td><td>Designer</td><td>1 место</td><td>Победа</td></tr>
+            <tr><td>2024</td><td>BIV Hack</td><td>Designer</td><td>3 место</td><td>Призёр</td></tr>
+            <tr><td>2024</td><td>Т1 Импульс</td><td>Designer</td><td>3 место</td><td>Призёр</td></tr>
+            <tr><td>2024</td><td>ФИЦ Хакатон</td><td>Designer</td><td>2 место</td><td>Призёр</td></tr>
+            <tr><td>2025</td><td>TenderHack</td><td>Designer</td><td>3 место</td><td>Призёр</td></tr>
+            <tr><td>2025</td><td>VTB MORE.Tech</td><td>Designer</td><td>1 место</td><td>Победа</td></tr>
+            <tr><td>2025</td><td>2ХАКАТОН 2ГИС</td><td>Designer</td><td>2 место</td><td>Призёр</td></tr>
+            <tr><td>2024</td><td>ITInno Hack</td><td>Designer</td><td>—</td><td>Участие</td></tr>
+            <tr><td>2024</td><td>24 часа в Т-Банке</td><td>Designer</td><td>—</td><td>Участие</td></tr>
+            <tr><td>2025</td><td>ЛЦТ</td><td>Designer</td><td>—</td><td>Участие</td></tr>
+            <tr><td>2025</td><td>IT_ONE ML Challenge</td><td>Designer</td><td>—</td><td>Участие</td></tr>
+        </tbody>
+    </table>
+</section>
+
+<section id="certificates" class="section collapsible">
+    <h2>Сертификаты</h2>
+
+    <div class="carousel">
+        <button class="carousel-btn" id="prev">←</button>
+
+        <img id="carouselImage" src="assets/images/cert1.jpg" alt="Сертификат">
+
+        <button class="carousel-btn" id="next">→</button>
+    </div>
+</section>
+
+
+
+<!-- ОПЫТ -->
+<section id="experience" class="section collapsible">
+
+    <h2 class="section-title">Опыт работы</h2>
+
+    <div class="job">
+        <h3>MISIS x MISIS</h3>
+        <p>Продуктовый дизайнер · 2024 — н.в.</p>
+        <ul>
+            <li>UX-исследования</li>
+            <li>Прототипирование</li>
+            <li>Работа с разработчиками</li>
+        </ul>
+    </div>
+
+    <div class="job">
+        <h3>VK</h3>
+        <p>Учебная практика · лето 2025</p>
+    </div>
+
+    <div class="job">
+        <h3>НИТУ МИСИС</h3>
+        <p>Графический дизайнер · 2023—2025</p>
+    </div>
+
+    <div class="job">
+        <h3>ООО «Полет Классика»</h3>
+        <p>Графический дизайнер · 2024</p>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <p>📞 <a href="tel:+79154500346">+7 915 450-03-46</a></p>
+    <p>✉️ <a href="mailto:dariaexplorer@gmail.com">dariaexplorer@gmail.com</a></p>
+
+    <div class="links">
+        <a href="https://t.me/Chumadanchik">Telegram</a>
+        <a href="https://www.behance.net/dariakorolenko">Behance</a>
+    </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
